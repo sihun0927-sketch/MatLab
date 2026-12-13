@@ -157,3 +157,28 @@ Chapter 8~13에서 장마다 5문제씩 만든 **난이도 어려움** 객관식
 | [H13-03](hard/problems.md) | 13.2.1~13.2.4 | 출력 고르기 | `polyfit` 1차(계수 순서) vs 원점 통과 `x'\y'`, 잔차 제곱합 `sum(r.^2)` |
 | [H13-04](hard/problems.md) | 13.4~13.5 | 옳은 설명 고르기 | `diff`(forward/backward 배정), `gradient(y,x)` vs `gradient(y)`, `trapz(x,y)` vs `trapz(y)` |
 | [H13-05](hard/problems.md) | 13.6~13.6.1 | 올바른 코드 고르기 | 연립 ODE solver 호출 — handle(`@`), 열벡터 출력, 입력 순서, 초기 조건 개수 |
+
+## 초고난도 18문제 (ultra)
+
+Chapter 8~13에서 장마다 3문제씩 만든 **초고난도** 객관식이다. 형식은 위와 같고(단일 정답, 보기 5개, MATLAB 실행 검증 없음, 답을 가린 재풀이로 대조), 한 문제에 개념 서너 개를 앞 장 내용과 함께 엮었다. 문제: [ultra/problems.md](ultra/problems.md) · 해답: [ultra/solutions.md](ultra/solutions.md)
+
+| 문제 | 절 | 유형 | 주제 |
+|---|---|---|---|
+| [U08-01](ultra/problems.md) | 8.3 | 출력 고르기 | 2차원 `find`의 열 우선 번호와 `[r, c]` 출력, `A(r, c)`는 짝이 아니라 부분행렬, `fprintf`의 열 순서 소비 |
+| [U08-02](ultra/problems.md) | 8.4 | 같은 결과를 내는 코드 | mask를 한 번 만들어 고정하면 순서와 무관, 바뀐 배열로 mask를 다시 만들면 결과가 달라짐, 고르기는 원소를 압축함, 0 경계 |
+| [U08-03](ultra/problems.md) | 8.5.1~8.5.4 | 실행 후 변수 값 | 배열 조건의 `if`/`elseif`는 모든 원소가 참일 때만 참, `switch`와 `mod`, `find`는 인덱스를 돌려줌 |
+| [U09-01](ultra/problems.md) | 9.1 | 출력 고르기 | `for` index array가 전치 행렬일 때 열 단위 반복 + logical indexing + linear index + `fprintf` 벡터 재사용 |
+| [U09-02](ultra/problems.md) | 9.3 | 옳은 설명 고르기 | `while` 안의 `continue`와 `break`, `continue`가 갱신을 건너뛸 때의 무한 루프, 변형별 추적 |
+| [U09-03](ultra/problems.md) | 9.5 | 빈칸에 들어갈 코드 고르기 | 중첩 loop에서 안쪽 loop만 끝내는 `break`, 안쪽 index 범위에 따른 비교 횟수, loop 뒤 index의 마지막 값 |
+| [U10-01](ultra/problems.md) | 10.1.4 | 출력 고르기 | `for` 누적 행렬 곱 `A^3` vs `A.^3`, transpose 행렬의 `find` 선형 인덱스를 원래 행렬에 쓰기 |
+| [U10-02](ultra/problems.md) | 10.1.6·10.1.8 | 빈칸에 들어갈 코드 | `det` 손계산, `A + k`와 `A + k*eye(2)`의 차이, `.*eye`는 대각 마스크, `eye(2)^k`는 단위 행렬 |
+| [U10-03](ultra/problems.md) | 10.2.1 | 옳은 설명 고르기 | `inv(A)*B`와 `B*inv(A)`의 차이, 우변을 열로 읽기, `(MN)' = N'M'`와 `inv(A')` |
+| [U11-01](ultra/problems.md) | 11.9 | 출력 고르기 | cell의 `( )`와 `{ }` 대입, 열 우선 linear index, char 산술, loop 누적 |
+| [U11-02](ultra/problems.md) | 11.11 | 오류가 나는 줄·원인 | table 열 이름 변경, dot 문법과 logical indexing 대입, string과 숫자의 `+`, 행 이름 중복 |
+| [U11-03](ultra/problems.md) | 11.12 | 옳은 설명 고르기 | synchronize의 union·linear 보간, 같은 열 이름의 접미사, 기본 synchronize의 NaN, logical indexing |
+| [U12-01](ultra/problems.md) | 12.1·12.2.3 | 실행 후 변수 값 | symbolic function 인수의 위치 대응, 입력 변수 이름 덮어쓰기, subs 배열 대입 |
+| [U12-02](ultra/problems.md) | 12.4 | 출력 고르기 | unitConvert 온도 차와 Absolute, separateUnits, 역순 인덱싱과 fprintf 벡터 소비 |
+| [U12-03](ultra/problems.md) | 12.6.2 | 옳은 설명 고르기 | 2차 dsolve의 초기값 문제와 경계값 문제, 같은 해가 나오는 경우, subs 배열과 논리 인덱싱 |
+| [U13-01](ultra/problems.md) | 13.1.3~13.1.4 | 실행 후 변수 값 | 행렬 z의 열별 `interp1` 보간 + `'linear','extrap'` 외삽 + `max`의 linear index(열 우선) + logical indexing |
+| [U13-02](ultra/problems.md) | 13.4~13.5 | 같은 결과를 내는 코드 | `gradient(v,t)` 양 끝 = forward·backward difference, `trapz(t,v)` = 사다리꼴 합, 입력 순서와 간격 1 가정 |
+| [U13-03](ultra/problems.md) | 13.6~13.6.1 | 옳은 설명 고르기 | anonymous function의 값 박제 + 이름 있는 함수의 handle 변수 + 연립 ODE 함수의 열벡터 출력 + 초기 조건은 tspan(1)에서의 값 |
