@@ -120,3 +120,40 @@ Holly Moore, *MATLAB for Engineers* 6th ed. 강의 슬라이드 Chapter 9~13에�
 | [13-15](ch13/problems.md) | 13.6 | 오류가 나는 줄·원인 고르기 | ODE 함수는 `(t,y)` 두 입력, 식에 y가 없어도 |
 | [13-16](ch13/problems.md) | 13.6 | 틀린 설명 고르기 | 초기 조건 = tspan 시작 시각, 출력 없으면 그래프, solver 표 |
 | [13-17](ch13/problems.md) | 13.6.1 | 오류가 나는 줄·원인 고르기 | 연립 ODE 함수의 출력은 열벡터 |
+
+## 고난도 30문제 (hard)
+
+Chapter 8~13에서 장마다 5문제씩 만든 **난이도 어려움** 객관식이다. 형식은 위와 같고(단일 정답, 보기 5개, MATLAB 실행 검증 없음, 답을 가린 재풀이로 대조), 한 문제에 개념 두세 개를 엮었다. 문제: [hard/problems.md](hard/problems.md) · 해답: [hard/solutions.md](hard/solutions.md)
+
+| 문제 | 절 | 유형 | 주제 |
+|---|---|---|---|
+| [H08-01](hard/problems.md) | 8.1 | 실행 후 변수 값 | 관계 연산자 + `&`, `\|`, `~`, `xor`, logical 배열의 `sum` |
+| [H08-02](hard/problems.md) | 8.3 | 출력 고르기 | 2차원 `find`의 열 우선 번호, `[r, c] = find`, `find`는 값이 아니라 인덱스 |
+| [H08-03](hard/problems.md) | 8.4 | 실행 후 변수 값 | logical indexing으로 값 바꾸기, 바뀐 뒤의 `find`, `~mask & 조건` |
+| [H08-04](hard/problems.md) | 8.5.1~8.5.2 | 출력 고르기 | 배열 조건의 `if`는 모든 원소가 참일 때만 참, `if/else`, `find` 결과로 비교 |
+| [H08-05](hard/problems.md) | 8.5.3~8.5.5 | 빈칸에 들어갈 코드 | `menu`는 버튼 번호를 돌려준다, `elseif` 조건 순서와 경계값 |
+| [H09-01](hard/problems.md) | 9.1 | 실행 후 변수 값 고르기 | 2차원 index array는 열 단위 + `d(n)` 배열 누적 |
+| [H09-02](hard/problems.md) | 9.2 | 출력 고르기 | index가 아닌 `while` 기준 + `if`/`else` + 카운터로 배열 늘리기 |
+| [H09-03](hard/problems.md) | 9.3 | 출력 고르기 | 중첩 loop 안의 `break`(안쪽만 종료)와 `continue`(이번 pass만 건너뜀) |
+| [H09-04](hard/problems.md) | 9.4 | 빈칸에 들어갈 코드 고르기 | midpoint break loop의 탈출 조건과 위치, "0이 아니면 참" |
+| [H09-05](hard/problems.md) | 9.6 | 옳은 설명 고르기 | `length` vs 원소 수 + linear index, 사전할당, 경과 시간 측정 |
+| [H10-01](hard/problems.md) | 10.1.3 | 빈칸 고르기 | outer product `u'*v`, 행렬 곱 차원, 열 인덱싱 |
+| [H10-02](hard/problems.md) | 10.1.5 | 옳은 설명 고르기 | `A^-1` vs `A.^-1`, `A^2` vs `A.*A`, 역행렬과의 곱 |
+| [H10-03](hard/problems.md) | 10.1.7 | 출력 고르기 | `eye` 행·열로 단위 벡터 만들기, `cross` 순서·성분 공식, 직교성 |
+| [H10-04](hard/problems.md) | 10.2.2 | 옳은 설명 고르기 | over-defined 시스템의 `\` — consistent면 같은 해, inconsistent면 least squares |
+| [H10-05](hard/problems.md) | 10.2.3 | 출력 고르기 | `magic(3)` 열 인덱싱 + `pascal(3)` 계수 행렬 + `rref([A, B])` 해는 마지막 열 |
+| [H11-01](hard/problems.md) | 11.1 | Workspace 값 계산 | `double·single·int16·복소수·uint8 바이트 수` |
+| [H11-02](hard/problems.md) | 11.2 | 실행 후 변수 값 | `char 산술, 문자·숫자 혼합 배열, string +, char padding` |
+| [H11-03](hard/problems.md) | 11.6 | 출력 고르기 | `categories 정렬 + find + logical indexing` |
+| [H11-04](hard/problems.md) | 11.8 | 출력 고르기 | `cat(3,…)·squeeze·cat(1,…)` |
+| [H11-05](hard/problems.md) | 11.10 | 옳은 설명 고르기 | `struct 확장·빈 field·field 안의 cell 인덱싱` |
+| [H12-01](hard/problems.md) | 12.1.2·12.2.1 | 실행 후 변수 값 | `simplify` 결과 미저장, `solve(== 7)`의 근 2개, `subs` |
+| [H12-02](hard/problems.md) | 12.2.2 | 출력 고르기 | `[A,B,C] = solve(...)`는 알파벳 순, structure는 field 이름 |
+| [H12-03](hard/problems.md) | 12.2.3 | 출력 고르기 | `symfun` 인수 순서 `[y, x]`, `subs` 배열 대입, 원본 불변 |
+| [H12-04](hard/problems.md) | 12.5.1·12.5.2 | 같은 결과를 내는 코드 고르기 | `diff`·`int`의 기본 변수 x, 변수가 하나뿐일 때의 기본 변수, 정적분 |
+| [H12-05](hard/problems.md) | 12.6.1·12.7 | 틀린 설명 고르기 | `dsolve` 경계 조건, `matlabFunction` 결과는 double |
+| [H13-01](hard/problems.md) | 13.1.1~13.1.3 | 실행 후 변수 값 | `interp1` linear 보간 + `'linear','extrap'` 외삽 + logical indexing |
+| [H13-02](hard/problems.md) | 13.1.4 | 같은 결과를 내는 코드 | 이중 선형 보간 `interp1` 두 번 = `interp2(x,y,z,xq,yq)` 입력 순서 |
+| [H13-03](hard/problems.md) | 13.2.1~13.2.4 | 출력 고르기 | `polyfit` 1차(계수 순서) vs 원점 통과 `x'\y'`, 잔차 제곱합 `sum(r.^2)` |
+| [H13-04](hard/problems.md) | 13.4~13.5 | 옳은 설명 고르기 | `diff`(forward/backward 배정), `gradient(y,x)` vs `gradient(y)`, `trapz(x,y)` vs `trapz(y)` |
+| [H13-05](hard/problems.md) | 13.6~13.6.1 | 올바른 코드 고르기 | 연립 ODE solver 호출 — handle(`@`), 열벡터 출력, 입력 순서, 초기 조건 개수 |
